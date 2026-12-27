@@ -1,4 +1,4 @@
-# Paper2Repo MVP Task Implementation Plan
+# Wujud MVP Task Implementation Plan
 
 > **Task plan for a service that has not been built.** The checkboxes are unchecked because
 > none of this work has started: FastAPI services, a PostgreSQL schema, a React app, a job

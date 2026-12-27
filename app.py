@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Paper2Repo Web Demo
+Wujud Web Demo
 A simple Flask web interface for converting PDFs to code
 """
 
@@ -115,7 +115,7 @@ def status():
     })
 
 if __name__ == '__main__':
-    print("🚀 Starting Paper2Repo Web Demo...")
+    print("🚀 Starting Wujud Web Demo...")
     print("📝 Visit http://localhost:5000 to use the interface")
     print("🔧 AWS Bedrock:", "Enabled" if converter.use_aws else "Demo mode (heuristics)")
     app.run(debug=True, host='0.0.0.0', port=5000)

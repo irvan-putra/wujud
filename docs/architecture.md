@@ -1,4 +1,4 @@
-# Paper2Repo Architecture
+# Wujud Architecture
 
 `pdf_to_code.py` turns one PDF into one Python repository on disk, and `app.py` is a small
 Flask page in front of it. Everything below is in those two files. Where something is
@@ -80,6 +80,6 @@ the version and whether the Bedrock path is on. There is no database: `uploads/`
 Tracked as issues, none of them built: a run of the Bedrock path against a real account
 (#1), a three-pane web layout (#2), provenance links from generated code back to the paper
 (#3), and sandboxed execution of generated code (#4). The four documents beside this one,
-`paper2repo_architecture.md`, `paper2repo_complete_spec.md`, `paper2repo_task_plan.md` and
-`paper2repo_v1_plan.md`, describe a larger service with a FastAPI backend, a PostgreSQL
+`planned-architecture.md`, `complete-spec.md`, `task-plan.md` and
+`v1-plan.md`, describe a larger service with a FastAPI backend, a PostgreSQL
 schema, a React frontend and Docker; none of that exists in the repository.

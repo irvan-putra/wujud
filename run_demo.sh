@@ -1,7 +1,7 @@
 #!/bin/bash
-# Paper2Repo Web Demo Startup Script
+# Wujud Web Demo Startup Script
 
-echo "🚀 Starting Paper2Repo Web Demo..."
+echo "🚀 Starting Wujud Web Demo..."
 
 # Check if virtual environment exists
 if [ ! -d "venv" ]; then

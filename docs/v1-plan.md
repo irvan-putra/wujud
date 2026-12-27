@@ -1,4 +1,4 @@
-# Paper2Repo v1 MVP Implementation Plan
+# Wujud v1 MVP Implementation Plan
 
 > **Implementation plan for a service that has not been built.** The weeks, the team size and
 > the deliverables are a plan, not a record. Nothing in this file is in the repository; the

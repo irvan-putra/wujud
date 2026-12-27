@@ -1,4 +1,4 @@
-# Paper2Repo: Complete Project Specification
+# Wujud: Complete Project Specification
 
 > **Specification for a service that has not been built.** Everything here is a target or a
 > plan: the personas, the numbers, the tech stack (FastAPI, PostgreSQL, Redis, S3, React,
@@ -183,4 +183,4 @@ PDF Upload → Parser → Planner → Generator → Verifier → Export
 
 ---
 
-**Ready to transform ML research reproducibility. Let's build Paper2Repo!**
+**Ready to transform ML research reproducibility. Let's build Wujud!**

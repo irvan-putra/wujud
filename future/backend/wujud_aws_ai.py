@@ -1,7 +1,7 @@
 # backend/app/services/ai/aws_ai_service.py
 # Sketch for a larger service, not part of this repository.
 # Nothing here is imported by the demo, and the `app.*` imports below do not exist here.
-# See docs/paper2repo_architecture.md for the design this belongs to.
+# See docs/planned-architecture.md for the design this belongs to.
 import boto3
 import json
 from typing import Dict, List, Optional
@@ -314,7 +314,7 @@ DOCKER_COMPOSE_AWS = """
     ports:
       - "8000:8000"
     environment:
-      - DATABASE_URL=postgresql://user:password@postgres/paper2repo
+      - DATABASE_URL=postgresql://user:password@postgres/wujud
       - REDIS_URL=redis://redis:6379
       - AWS_REGION=us-east-1
       - AWS_ACCESS_KEY_ID=${AWS_ACCESS_KEY_ID}

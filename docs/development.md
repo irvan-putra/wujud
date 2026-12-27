@@ -10,8 +10,8 @@
 ### Local Development
 ```bash
 # Clone repository
-git clone https://github.com/irvan-putra/paper2repo.git
-cd paper2repo
+git clone https://github.com/irvan-putra/wujud.git
+cd wujud
 
 # Create virtual environment
 python -m venv venv
@@ -45,7 +45,7 @@ sample, `outputs/1805.10616v4/`, matches the heuristic path.
 ## Code Structure
 
 ```
-paper2repo/
+wujud/
 ├── app.py                  # Flask demo: upload a PDF, see the generated files
 ├── templates/index.html    # The one page the demo serves
 ├── run_demo.sh             # Makes a virtualenv, installs, starts the demo
@@ -57,7 +57,7 @@ paper2repo/
 │   └── sample_output/      # analysis, structure, model, tests, requirements
 ├── outputs/                # Committed runs, e.g. outputs/1805.10616v4/
 ├── future/                 # Backend sketches for a larger service, not imported
-│   └── backend/            # paper2repo_aws_ai.py, paper2repo_models.py
+│   └── backend/            # wujud_aws_ai.py, wujud_models.py
 ```
 
 Planned, and not in the tree because it does not exist: a FastAPI backend, a React

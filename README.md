@@ -1,4 +1,4 @@
-# Paper2Repo
+# Wujud
 
 Proof of concept: turn a research paper's PDF into a runnable Python repository. The target is under 10 minutes per paper; this is early-stage and not everything works end to end yet - see **Current Status** below.
 
@@ -7,8 +7,8 @@ Proof of concept: turn a research paper's PDF into a runnable Python repository.
 ### Web Interface (Recommended)
 ```bash
 # Clone and setup
-git clone https://github.com/irvan-putra/paper2repo.git
-cd paper2repo
+git clone https://github.com/irvan-putra/wujud.git
+cd wujud
 
 # Start web demo
 ./run_demo.sh
@@ -94,8 +94,8 @@ before every commit.
 
 ### Installation
 ```bash
-git clone https://github.com/irvan-putra/paper2repo.git
-cd paper2repo
+git clone https://github.com/irvan-putra/wujud.git
+cd wujud
 pip install -r requirements.txt
 ```
 
@@ -115,7 +115,7 @@ python pdf_to_code.py paper.pdf
 - [Architecture Overview](docs/architecture.md): the pipeline, the two paths and the demo as they are today
 - [Development Guide](docs/development.md): setup, testing, code structure and the roadmap
 
-Plans for a larger service, none of them built here: [paper2repo_architecture.md](docs/paper2repo_architecture.md), [paper2repo_complete_spec.md](docs/paper2repo_complete_spec.md), [paper2repo_task_plan.md](docs/paper2repo_task_plan.md), [paper2repo_v1_plan.md](docs/paper2repo_v1_plan.md).
+Plans for a larger service, none of them built here: [planned-architecture.md](docs/planned-architecture.md), [complete-spec.md](docs/complete-spec.md), [task-plan.md](docs/task-plan.md), [v1-plan.md](docs/v1-plan.md).
 
 ## 🤝 Contributing
 
@@ -142,7 +142,7 @@ Plans for a larger service, none of them built here: [paper2repo_architecture.md
 - Advanced provenance tracking. Tracked as issue #3.
 - Sandboxed code execution. Tracked as issue #4.
 
-- [#5 The download route zips any filesystem path it is given, and the demo runs a debug server open to the network](https://github.com/irvan-putra/paper2repo/issues/5)
+- [#5 The download route zips any filesystem path it is given, and the demo runs a debug server open to the network](https://github.com/irvan-putra/wujud/issues/5)
 
 ## 📄 License
 
@@ -155,7 +155,7 @@ This project is licensed under the GNU Affero General Public License v3.0 - see 
 
 ## 📞 Contact
 
-- **Issues**: [GitHub Issues](https://github.com/irvan-putra/paper2repo/issues)
+- **Issues**: [GitHub Issues](https://github.com/irvan-putra/wujud/issues)
 
 ---
 

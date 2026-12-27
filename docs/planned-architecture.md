@@ -1,4 +1,4 @@
-# Paper2Repo System Architecture
+# Wujud System Architecture
 
 > **Design document, not a description of the repository.** It describes a service that has
 > not been built: a FastAPI backend, PostgreSQL and Redis, S3 storage, a React frontend,
@@ -232,7 +232,7 @@ services:
     environment:
       - DATABASE_URL=postgresql://...
       - REDIS_URL=redis://...
-      - S3_BUCKET=paper2repo-storage
+      - S3_BUCKET=wujud-storage
     
   frontend:
     build: ./frontend
