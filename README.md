@@ -127,23 +127,22 @@ Plans for a larger service, none of them built here: [planned-architecture.md](d
 
 ## Roadmap
 
-### 📊 Current Status
+Open work, grouped by area. Each line is one issue and the issue holds the detail.
 
+**Ideas**
 
-✅ **Proof of Concept Complete**
-- PDF text extraction working
-- Basic code generation functional
-- Test suite generation
-- Complete repository export
+- [AWS Bedrock integration for better AI (idea)](https://github.com/irvan-putra/wujud/issues/1)
+- [Web UI with three-pane layout (idea)](https://github.com/irvan-putra/wujud/issues/2)
+- [Advanced provenance tracking (idea)](https://github.com/irvan-putra/wujud/issues/3)
+- [Sandboxed code execution (idea)](https://github.com/irvan-putra/wujud/issues/4)
 
-💡 **Ideas**
-- AWS Bedrock integration for better AI. Tracked as issue #1.
-- Web UI with three-pane layout. Tracked as issue #2.
-- Advanced provenance tracking. Tracked as issue #3.
-- Sandboxed code execution. Tracked as issue #4.
-- Mutation testing over the Python source, with a floor that only rises. Tracked as issue #6.
+**A fault to fix**
 
-- [#5 The download route zips any filesystem path it is given, and the demo runs a debug server open to the network](https://github.com/irvan-putra/wujud/issues/5)
+- [The download route zips any filesystem path it is given, and the demo runs a debug server open to the network](https://github.com/irvan-putra/wujud/issues/5)
+
+**Checks**
+
+- [Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/wujud/issues/6)
 
 ## 📄 License
 
