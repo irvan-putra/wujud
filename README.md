@@ -129,18 +129,18 @@ Plans for a larger service, none of them built here: [planned-architecture.md](d
 
 Open work, grouped by area. Each line is one issue and the issue holds the detail.
 
-**Ideas**
+### Ideas
 
 - [AWS Bedrock integration for better AI (idea)](https://github.com/irvan-putra/wujud/issues/1)
 - [Web UI with three-pane layout (idea)](https://github.com/irvan-putra/wujud/issues/2)
 - [Advanced provenance tracking (idea)](https://github.com/irvan-putra/wujud/issues/3)
 - [Sandboxed code execution (idea)](https://github.com/irvan-putra/wujud/issues/4)
 
-**A fault to fix**
+### A fault to fix
 
 - [The download route zips any filesystem path it is given, and the demo runs a debug server open to the network](https://github.com/irvan-putra/wujud/issues/5)
 
-**Checks**
+### Checks
 
 - [Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/wujud/issues/6)
 
