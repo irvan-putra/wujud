@@ -140,10 +140,6 @@ Open work, grouped by area. Each line is one issue and the issue holds the detai
 
 - [The download route zips any filesystem path it is given, and the demo runs a debug server open to the network](https://github.com/irvan-putra/wujud/issues/5)
 
-### Checks
-
-- [Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/wujud/issues/6)
-
 ## 📄 License
 
 This project is licensed under the GNU Affero General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
